@@ -7,6 +7,8 @@ using namespace std;
 
 void sayHello() {
 	cout << "Hello, GitHub!" << endl;
+	cout << "Hello world!" << endl;
 }
+
 
 #endif
